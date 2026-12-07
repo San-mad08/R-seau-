@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css">
+<style>
+:root{--navy:#0b3a73;--navy2:#08294f;--orange:#f07a1f;--green:#16a04a;--sky:#5fb8ff;--W:1080px;--H:1920px;--heroH:1060px;--top:940px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:var(--W);height:var(--H);overflow:hidden;font-family:Poppins,sans-serif}
+.c{position:relative;width:var(--W);height:var(--H);overflow:hidden;background:linear-gradient(180deg,#0b3a73 0%,#0b3a73 50%,#08294f 100%)}
+.hero{position:absolute;inset:0 0 auto 0;height:var(--heroH);background:url(foule.jpg) 48% 30%/cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,58,115,.15) 0%,rgba(11,58,115,0) 25%,rgba(11,58,115,.75) 65%,#0b3a73 96%)}
+.logo{position:absolute;top:40px;left:40px;background:#fff;border-radius:22px;padding:14px 22px;box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:3}
+.logo img{height:96px;display:block}
+.week{position:absolute;top:52px;right:40px;z-index:3;background:rgba(8,41,79,.85);color:#fff;border:2px solid rgba(255,255,255,.35);border-radius:40px;padding:12px 26px;font-weight:700;letter-spacing:.14em;font-size:20px}
+.week b{color:var(--orange)}
+.txt{position:absolute;left:68px;right:60px;top:var(--top);z-index:4;color:#fff}
+.kick{font-family:Lora,serif;font-style:italic;font-weight:500;color:var(--orange);font-size:58px;line-height:1;text-shadow:0 2px 14px rgba(0,0,0,.4)}
+h1{font-weight:900;font-size:94px;white-space:nowrap;line-height:.98;letter-spacing:-1px;margin-top:10px;text-shadow:0 4px 20px rgba(0,0,0,.3)}
+h1 em{font-style:normal;color:var(--sky)}
+.bars{display:flex;gap:14px;margin:24px 0}
+.bars i{display:block;width:86px;height:8px;border-radius:4px}
+.box{position:relative;border:2px solid rgba(255,255,255,.22);background:rgba(255,255,255,.07);border-radius:26px;padding:28px 40px 26px}
+.tag{display:inline-block;background:var(--sky);color:var(--navy2);font-weight:800;letter-spacing:.14em;font-size:20px;border-radius:30px;padding:8px 22px;margin-bottom:16px}
+.q{position:absolute;right:34px;top:-6px;font-family:Lora,serif;font-size:190px;line-height:1;color:var(--orange);opacity:.9}
+.poem{font-family:Lora,serif;font-style:italic;font-weight:500;font-size:30px;line-height:1.5;color:#eaf1fb}
+.poem p+p{margin-top:14px}
+.poem b{color:var(--sky);font-weight:600}
+.verbs{display:flex;gap:14px;margin-top:20px}
+.verbs span{flex:1;text-align:center;background:var(--orange);color:#fff;font-weight:800;letter-spacing:.08em;font-size:27px;border-radius:18px;padding:14px 0;box-shadow:0 10px 24px rgba(240,122,31,.3)}
+.verbs span:nth-child(2){background:#fff;color:var(--navy)}
+.verbs span:nth-child(3){background:var(--green);box-shadow:0 10px 24px rgba(22,160,74,.3)}
+.foot{position:absolute;left:0;right:0;bottom:0;height:120px;background:#fff;display:flex;align-items:center;justify-content:center;gap:16px;color:var(--navy);font-size:21px;font-weight:600;z-index:5}
+.foot .d{width:7px;height:7px;border-radius:50%;background:var(--orange)}
+.foot strong{font-weight:800}
+.flag{position:absolute;left:0;right:0;bottom:120px;height:8px;display:flex;z-index:5}.flag i{flex:1}
+</style></head><body><div class="c">
+<div class="hero"></div>
+<div class="logo"><img src="logo-ms.jpg"></div>
+<div class="week">BONNE <b>SEMAINE</b></div>
+<div class="txt">
+  <div class="kick">Jeunesse d'Attécoubé,</div>
+  <h1><em>L'ÉLAN</em> CONTINUE</h1>
+  <div class="bars"><i style="background:var(--orange)"></i><i style="background:#fff"></i><i style="background:var(--green)"></i></div>
+  <div class="box">
+    <div class="q">”</div>
+    <span class="tag">LA POÉSIE DE LA SEMAINE</span>
+    <div class="poem">
+      <p>Nous étions une étincelle, nous sommes devenus <b>flamme</b> ;<br>Dans chaque quartier, la jeunesse a retrouvé son âme.<br>Des idées sont nées, des projets ont fleuri,<br>Et toute une génération s'est levée, <b>unie</b>.</p>
+      <p>Mais l'élan d'aujourd'hui doit porter demain :<br>Ensemble, main dans la main, traçons le chemin.<br>Toucher chaque rue, chaque vie, chaque cœur…<br>Attécoubé avance, sa <b>jeunesse en moteur</b>.</p>
+    </div>
+  </div>
+  <div class="verbs"><span>PROPOSER</span><span>ORGANISER</span><span>IMPACTER</span></div>
+</div>
+<div class="flag"><i style="background:var(--orange)"></i><i style="background:#fff"></i><i style="background:var(--green)"></i></div>
+<div class="foot"><strong>Mamadou SANOGO</strong><span class="d"></span>Conseiller municipal<span class="d"></span>Président des jeunes d'Attécoubé</div>
+</div></body></html>
