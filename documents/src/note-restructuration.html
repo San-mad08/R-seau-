@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Note au Coordonnateur général : restructuration du Réseau</title>
+<style>
+@font-face{font-family:P;src:url(fonts/Poppins_400Regular.ttf);font-weight:400}
+@font-face{font-family:P;src:url(fonts/Poppins_500Medium.ttf);font-weight:500}
+@font-face{font-family:P;src:url(fonts/Poppins_700Bold.ttf);font-weight:700}
+@font-face{font-family:P;src:url(fonts/Poppins_600SemiBold_Italic.ttf);font-weight:600;font-style:italic}
+@page{size:A4;margin:16mm 17mm 16mm 17mm}
+:root{--navy:#0d2a63;--orange:#f28c1e;--green:#1f7a3a;--ink:#1d2433;--muted:#5b6577;--tint:#f1f5fb;--line:#d9e1ec}
+*{box-sizing:border-box}
+body{font-family:P,sans-serif;font-size:9.6pt;line-height:1.5;color:var(--ink);margin:0}
+h1{font-size:15pt;color:var(--navy);margin:0 0 2mm;line-height:1.25}
+h2{font-size:11pt;color:var(--navy);margin:5mm 0 1.6mm;padding-bottom:1mm;border-bottom:1.5px solid var(--orange);break-after:avoid}
+h2 .n{color:var(--orange);margin-right:2mm}
+h3{font-size:9.8pt;color:var(--navy);margin:3mm 0 1mm;break-after:avoid}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-left:5mm}
+li{margin-bottom:.8mm}
+b,strong{color:var(--navy);font-weight:700}
+.head{display:flex;align-items:center;gap:5mm;border-bottom:3px solid var(--navy);padding-bottom:3mm;margin-bottom:4mm}
+.head img{width:21mm;height:21mm;border-radius:3mm}
+.head .org{font-weight:700;color:var(--navy);font-size:12pt;line-height:1.2}
+.head .tag{font-size:8.5pt;color:var(--muted)}
+.head .kind{margin-left:auto;background:var(--orange);color:var(--navy);font-weight:700;font-size:9pt;padding:1.5mm 4mm;border-radius:10mm;letter-spacing:.08em}
+.meta{display:grid;grid-template-columns:28mm 1fr;gap:.6mm 3mm;font-size:9.2pt;background:var(--tint);border-left:3px solid var(--navy);padding:3mm 4mm;margin-bottom:4mm}
+.meta dt{font-weight:700;color:var(--navy)}
+.meta dd{margin:0}
+.lead{font-size:9.8pt}
+table{width:100%;border-collapse:collapse;margin:1.5mm 0 2.5mm;font-size:8.9pt;break-inside:avoid}
+th{background:var(--navy);color:#fff;text-align:left;font-weight:500;padding:1.5mm 2.5mm}
+td{padding:1.4mm 2.5mm;border-bottom:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:#f8fafd}
+td.d{white-space:nowrap;font-weight:500;color:var(--navy)}
+.box{background:var(--tint);border-radius:2mm;padding:3mm 4mm;margin:2mm 0 3mm;break-inside:avoid}
+.box.key{border-left:3px solid var(--orange)}
+.reco{counter-reset:r;list-style:none;padding:0;margin:0}
+.reco li{counter-increment:r;position:relative;padding-left:8mm;margin-bottom:1.4mm}
+.reco li::before{content:counter(r);position:absolute;left:0;top:.2mm;width:5.2mm;height:5.2mm;border-radius:50%;background:var(--navy);color:#fff;font-size:7.8pt;font-weight:700;display:flex;align-items:center;justify-content:center}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;margin:2mm 0 3mm}
+.lvl{border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:2mm;padding:2.5mm 3mm;font-size:8.8pt}
+.lvl.s{border-top-color:var(--green)}
+.lvl.o{border-top-color:var(--orange)}
+.lvl b{display:block;font-size:9.6pt;margin-bottom:.8mm}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:5mm;break-inside:avoid}
+.sign{margin-top:6mm;display:flex;justify-content:flex-end}
+.sign div{text-align:center;min-width:70mm}
+.sign .line{margin-top:16mm;border-top:1px solid var(--muted);padding-top:1mm;font-size:8.5pt;color:var(--muted)}
+.foot{position:fixed;bottom:-10mm;left:0;right:0;font-size:7.5pt;color:var(--muted);display:flex;justify-content:space-between}
+.pb{break-before:page}
+</style>
+</head>
+<body>
+
+<div class="head">
+  <img src="../../assets/img/logo-reseau.jpg" alt="">
+  <div><div class="org">Réseau Tous pour Attécoubé</div><div class="tag">Unis · Engagés · Solidaires · Pour Attécoubé</div></div>
+  <div class="kind">NOTE</div>
+</div>
+
+<dl class="meta">
+  <dt>À l'attention de</dt><dd>M. Narcisse BOUO, Coordonnateur général</dd>
+  <dt>De</dt><dd>Le Vice-coordonnateur chargé de la restructuration</dd>
+  <dt>Date</dt><dd>Attécoubé, le 13 décembre 2026</dd>
+  <dt>Objet</dt><dd><b>Recommandations pour la restructuration du Réseau</b></dd>
+</dl>
+
+<p>Monsieur le Coordonnateur général,</p>
+<p class="lead">Suite à ma nomination en qualité de Vice-coordonnateur chargé de la restructuration, j'ai l'honneur de vous soumettre mes recommandations. Elles complètent l'organigramme adopté au conclave du 14 novembre 2026, qui compte 14 coordinations de zone, que je désigne ici comme « districts », 52 secteurs de proximité et un socle de 1 040 électeurs.</p>
+<p>Mon objectif est double : élargir notre base en ouvrant le Réseau à tous, et asseoir la légitimité de nos responsables sur des résultats de terrain. Les titres se gagneront par le recrutement. Les investitures viendront donc à la fin du processus, et non au début.</p>
+
+<h2><span class="n">1</span>Mes recommandations</h2>
+<ol class="reco">
+  <li><b>Garder les responsabilités des districts.</b> Les responsables de district conservent leurs attributions et leur périmètre.</li>
+  <li><b>Installer des sections</b> dans chaque district, comme échelon de proximité.</li>
+  <li><b>Ne pas figer la composition des secteurs.</b> Dans un district donné, toute personne qui épouse la vision du Réseau et qui est en mesure de former un bureau de 20 personnes peut être responsable de son secteur. Le nombre de secteurs n'est plus plafonné.</li>
+  <li><b>Ouvrir l'adhésion à tous</b> par une vaste campagne de communication, sur le terrain et sur les plateformes numériques, en relançant aussi nos membres actuels.</li>
+  <li><b>Confier une mission aux responsables de district.</b> À côté de cette voie ouverte, chacun devra former au moins 20 bureaux de secteur pour asseoir sa légitimité.</li>
+  <li><b>Fixer des délais</b> pour chaque étape : recrutement, composition des bureaux, formation.</li>
+  <li><b>N'investir qu'au terme du processus</b>, une fois les bureaux recrutés, composés et formés.</li>
+</ol>
+
+<h2><span class="n">2</span>L'organisation territoriale</h2>
+<div class="levels">
+  <div class="lvl"><b>District</b>Échelon de responsabilité. Le responsable anime son territoire, émet un avis sur les nouveaux secteurs et forme lui-même au moins 20 bureaux.</div>
+  <div class="lvl s"><b>Section</b>Nouvel échelon de proximité. Elle regroupe les secteurs d'un même lieu de vote ou d'un même quartier et assure le suivi des membres.</div>
+  <div class="lvl o"><b>Secteur</b>Unité de base, ouverte et sans plafond. Il naît d'un bureau de 20 personnes, qu'il soit formé par un militant ou par le responsable de district.</div>
+</div>
+<p>La Vice-coordination Structuration territoriale et la Commission Recrutement et Adhésion valident chaque bureau avant son enregistrement.</p>
+
+<h2 class="pb"><span class="n">3</span>Les secteurs ouverts : conditions et procédure</h2>
+<div class="cols">
+  <div>
+    <h3>Pour diriger un secteur, il faut :</h3>
+    <ul>
+      <li>signer une fiche d'engagement à la vision et aux textes du Réseau ;</li>
+      <li>présenter un bureau complet de 20 personnes (nom, contact, quartier, lieu de vote), de préférence électrices ou en cours d'inscription ;</li>
+      <li>se rattacher à un district et à une section.</li>
+    </ul>
+    <h3>Procédure</h3>
+    <ol>
+      <li>Retrait de la fiche de bureau, au district ou en ligne.</li>
+      <li>Dépôt de la liste avant la date de clôture.</li>
+      <li>Vérification par la Commission Recrutement et Adhésion.</li>
+      <li>Avis du district, puis validation par la Vice-coordination Structuration territoriale.</li>
+      <li>Formation du bureau, puis investiture.</li>
+    </ol>
+  </div>
+  <div>
+    <h3>Règles de fonctionnement</h3>
+    <ul>
+      <li><b>Un membre, un seul bureau.</b> Un nom déjà inscrit ailleurs n'est pas compté.</li>
+      <li><b>Six fonctions minimales</b> : responsable, adjoint, secrétaire, trésorier, chargé de la mobilisation, chargé de la communication.</li>
+      <li><b>Femmes et jeunes aux responsabilités.</b> Les femmes représentent 74 % de nos membres électeurs et 52 % de nos enrôlés ont 35 ans ou moins. Chaque bureau doit compter au moins une femme et un jeune parmi ses six fonctions.</li>
+      <li><b>Effectif maintenu.</b> Un secteur qui passe sous 20 membres a 30 jours pour se compléter ; à défaut, il fusionne avec un secteur voisin.</li>
+      <li><b>Listes contrôlées.</b> Appel d'un échantillon de membres et présence obligatoire du bureau aux formations.</li>
+    </ul>
+  </div>
+</div>
+
+<h2><span class="n">4</span>La mission des responsables de district</h2>
+<p>Chaque responsable de district formera <b>au moins 20 bureaux de secteur</b> avant la clôture du recrutement. Les secteurs créés par des militants indépendants seront rattachés à son district, mais ne compteront pas dans cet objectif : il doit recruter lui-même.</p>
+<p>À l'échelle du Réseau, cela représente au moins <b>280 bureaux</b>, contre 52 secteurs aujourd'hui. Cet objectif est réaliste au regard des <b>5 911 personnes</b> déjà recensées par le Réseau.</p>
+<table>
+  <tr><th style="width:42%">Étape</th><th>Attendu</th></tr>
+  <tr><td>Point d'étape à mi-parcours (31 janvier)</td><td>10 bureaux formés ; appui de la Mobilisation de la rive pour les districts en retard</td></tr>
+  <tr><td>Clôture du recrutement (28 février)</td><td>20 bureaux déposés et validés par la Commission Recrutement et Adhésion</td></tr>
+  <tr><td>Avant le lancement</td><td>Désignation des responsables des quatre districts vacants : Banco, Gbebouto, Cité Fermont, Agban Village</td></tr>
+</table>
+
+<h2><span class="n">5</span>La campagne d'adhésion</h2>
+<div class="box key"><b>Message :</b> « Le Réseau t'ouvre ses portes. Forme ton bureau, deviens responsable de ton secteur. Le Réseau Tous pour Attécoubé, c'est toi, c'est moi. »</div>
+<div class="cols">
+  <div>
+    <h3>Relancer nos membres</h3>
+    <ul>
+      <li>Rappeler les 5 911 personnes recensées pour confirmer ou renouveler leur adhésion.</li>
+      <li>Les inviter à rejoindre un bureau ou à en former un.</li>
+      <li>Mettre à jour leurs contacts.</li>
+    </ul>
+    <h3>Sur le terrain</h3>
+    <ul>
+      <li>Rencontres de quartier et porte-à-porte sur les deux rives.</li>
+      <li>Relais des leaders de femmes et de jeunes, des chefferies et des guides religieux.</li>
+      <li>Annonces sur la radio Attécoubé FM.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Sur les plateformes</h3>
+    <ul>
+      <li>Un formulaire d'adhésion en ligne, avec un lien unique partagé partout.</li>
+      <li>Un groupe WhatsApp par district pour accueillir les nouveaux adhérents.</li>
+      <li>Des publications régulières : appels à adhérer, témoignages, compteur des bureaux formés par district.</li>
+      <li>Un kit de campagne : affiche, visuel, courte vidéo, fiche d'adhésion, fiche de bureau de 20.</li>
+    </ul>
+  </div>
+</div>
+<table>
+  <tr><th style="width:42%">Volet</th><th>Instance responsable</th></tr>
+  <tr><td>Pilotage de la campagne et fichier des adhésions</td><td>Commission Recrutement et Adhésion</td></tr>
+  <tr><td>Formulaire, publications, groupes en ligne</td><td>Influence numérique et Propagande</td></tr>
+  <tr><td>Message, visuels, radio</td><td>Relations publiques et Communication</td></tr>
+  <tr><td>Terrain, rive droite et rive gauche</td><td>Secrétariats à la Mobilisation</td></tr>
+  <tr><td>Relais communautaires</td><td>Vice-coordination Cohésion interne, Élus, Notabilités et Guides religieux</td></tr>
+</table>
+
+<h2><span class="n">6</span>Le calendrier</h2>
+<p>Je propose un recrutement de huit semaines et des investitures à partir du 25 avril 2027.</p>
+<table>
+  <tr><th style="width:30%">Phase</th><th style="width:26%">Dates proposées</th><th>Contenu</th></tr>
+  <tr><td class="d">Préparation</td><td>15 déc. 2026 – 4 janv. 2027</td><td>Validation de cette note, kit de campagne, formulaire en ligne, désignation des districts vacants</td></tr>
+  <tr><td class="d">Campagne et recrutement</td><td>5 janv. – 28 févr. 2027</td><td>Adhésions, réadhésions et dépôt des bureaux ; point d'étape le 31 janvier</td></tr>
+  <tr><td class="d">Composition des bureaux</td><td>1er – 21 mars 2027</td><td>Vérification des listes, répartition des fonctions, installation des sections</td></tr>
+  <tr><td class="d">Formation des bureaux</td><td>22 mars – 18 avr. 2027</td><td>Sessions par district avec le Secrétariat à la Formation</td></tr>
+  <tr><td class="d">Investitures</td><td>25 avr. – 9 mai 2027</td><td>Uniquement pour les bureaux validés et formés</td></tr>
+</table>
+
+<h2><span class="n">7</span>Le suivi</h2>
+<p>Un fichier central unique, tenu par le Secrétariat à l'Organisation, enregistrera chaque adhésion et chaque bureau. Je vous transmettrai chaque semaine un point par district : nouvelles adhésions et réadhésions, bureaux déposés et validés, avancement de chaque responsable de district vers ses 20 bureaux. L'accès à ce fichier, qui contient des données personnelles, sera limité aux personnes chargées du suivi.</p>
+
+<h2><span class="n">8</span>Les décisions que je vous soumets</h2>
+<ol class="reco">
+  <li><b>Taille des bureaux formés par les districts.</b> 20 bureaux de 20 membres représentent 400 personnes par district. Je vous propose de retenir ce chiffre ; l'alternative serait 10 bureaux, soit 200 personnes.</li>
+  <li><b>Découpage des sections</b> : une section par lieu de vote ou par quartier.</li>
+  <li><b>District qui n'atteint pas son objectif</b> : délai supplémentaire, renfort d'un adjoint ou réexamen de la responsabilité.</li>
+  <li><b>Validation du calendrier</b> proposé ci-dessus.</li>
+  <li><b>Cotisation d'adhésion</b> : dès la campagne, en lien avec l'objectif d'autonomie financière d'Horizon 2030, ou après les investitures.</li>
+</ol>
+
+<p style="margin-top:4mm">Je reste à votre disposition pour vous présenter ces propositions et les ajuster selon vos orientations, avant leur présentation au Conseil des Élus et aux Vice-coordonnateurs.</p>
+<p>Je vous prie d'agréer, Monsieur le Coordonnateur général, l'expression de ma haute considération.</p>
+
+<div class="sign"><div>Le Vice-coordonnateur chargé de la restructuration<div class="line">Nom et signature</div></div></div>
+
+</body>
+</html>
