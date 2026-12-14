@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css">
+<style>
+:root{--navy:#0b3a73;--navy2:#08294f;--orange:#f07a1f;--green:#16a04a;--sky:#5fb8ff;
+--W:1080px;--H:1920px;--heroH:1180px;--diag:130px;--t1:118px;--t2:146px;--thumbH:250px;--fh:120px;--pad:50px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:var(--W);height:var(--H);overflow:hidden;font-family:Poppins,sans-serif;background:var(--navy2)}
+.c{position:relative;width:var(--W);height:var(--H);overflow:hidden;background:linear-gradient(180deg,#0b3a73,#08294f)}
+.hero{position:absolute;left:0;right:0;top:0;height:var(--heroH);background:url(p6.jpg) 52% 45%/cover;clip-path:polygon(0 0,100% 0,100% calc(100% - var(--diag)),0 100%)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,41,79,.55) 0%,rgba(8,41,79,0) 22%,rgba(8,41,79,0) 45%,rgba(8,41,79,.85) 100%)}
+.stripes{position:absolute;left:0;right:0;top:calc(var(--heroH) - var(--diag));height:calc(var(--diag) + 40px)}
+.top{position:absolute;top:80px;left:var(--pad);right:var(--pad);display:flex;justify-content:space-between;align-items:flex-start;z-index:3}
+.lg{background:#fff;border-radius:20px;padding:12px 20px;box-shadow:0 10px 26px rgba(0,0,0,.3)}.lg img{height:84px;display:block}
+.stamp{width:150px;height:150px;border-radius:50%;background:var(--orange);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;border:5px solid #fff;box-shadow:0 12px 30px rgba(0,0,0,.35);transform:rotate(8deg);line-height:1}
+.stamp small{font-size:15px;font-weight:700;letter-spacing:.16em}
+.stamp b{font-size:66px;font-weight:900;letter-spacing:-2px}
+.stamp b sup{font-size:22px;vertical-align:top;position:relative;top:8px;margin-right:2px;letter-spacing:0}
+.title{position:absolute;left:var(--pad);bottom:calc(var(--H) - var(--heroH) + var(--diag) - 10px);z-index:3;color:#fff}
+.pill{display:inline-block;background:#fff;color:var(--navy);font-weight:800;letter-spacing:.16em;font-size:19px;padding:9px 20px;border-radius:30px;margin-bottom:14px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.pill i{font-style:normal;color:var(--orange)}
+.t1{font-weight:900;font-size:var(--t1);line-height:.9;letter-spacing:-1px;text-shadow:0 6px 24px rgba(0,0,0,.45)}
+.t2{font-weight:900;font-size:var(--t2);line-height:.95;letter-spacing:-2px;color:var(--orange);text-shadow:0 6px 24px rgba(0,0,0,.45)}
+.low{position:absolute;left:var(--pad);right:var(--pad);top:calc(var(--heroH) + 30px);bottom:calc(var(--fh) + 8px);display:flex;flex-direction:column;justify-content:space-evenly;z-index:2}
+.thumbs{display:flex;gap:16px}
+.thumbs div{flex:1;position:relative}
+.thumbs .ph{height:var(--thumbH);border-radius:16px;background-size:cover;border:4px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.thumbs span{position:absolute;left:50%;bottom:-14px;transform:translateX(-50%);white-space:nowrap;background:var(--c);color:#fff;font-weight:800;font-size:16px;letter-spacing:.12em;padding:6px 14px;border-radius:20px;box-shadow:0 6px 14px rgba(0,0,0,.3)}
+.tag{text-align:center;font-family:Lora,serif;font-style:italic;font-weight:600;color:#fff;font-size:calc(var(--t1) * .36)}
+.tag b{color:var(--orange);font-weight:600}
+.wk{background:linear-gradient(90deg,#f07a1f,#f59a2c);border-radius:20px;padding:14px 26px;display:flex;align-items:center;justify-content:center;gap:16px;box-shadow:0 12px 30px rgba(240,122,31,.35)}
+.wk .ic{flex:none;width:52px;height:52px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+.wk div:last-child{font-weight:900;font-size:calc(var(--t1) * .31);color:#fff;text-transform:uppercase;letter-spacing:-.2px}
+.flag{position:absolute;left:0;right:0;bottom:var(--fh);height:8px;display:flex}.flag i{flex:1}
+.foot{position:absolute;left:0;right:0;bottom:0;height:var(--fh);background:#fff;display:flex;align-items:center;justify-content:center;gap:16px;color:var(--navy);font-size:21px;font-weight:600;flex-wrap:wrap;padding:0 40px}
+.foot .d{width:7px;height:7px;border-radius:50%;background:var(--orange)}.foot strong{font-weight:800}
+</style></head><body><div class="c">
+<div class="hero"></div>
+<svg class="stripes" viewBox="0 0 1080 150" preserveAspectRatio="none">
+  <polygon points="0,110 1080,0 1080,14 0,124" fill="#f07a1f"/>
+  <polygon points="0,124 1080,14 1080,24 0,134" fill="#ffffff"/>
+  <polygon points="0,134 1080,24 1080,38 0,148" fill="#16a04a"/>
+</svg>
+<div class="top"><div class="lg"><img src="logo-ms.jpg"></div><div class="stamp"><small>SEMAINE</small><b><sup>N°</sup>51</b></div></div>
+<div class="title"><div class="pill">RÉUNIONS <i>•</i> FORMATIONS <i>•</i> TERRAIN</div><div class="t1">TOUJOURS</div><div class="t2">MOBILISÉS</div></div>
+<div class="low">
+  <div class="thumbs">
+    <div><div class="ph" style="background-image:url(p1.jpg);background-position:55% 35%"></div><span style="--c:var(--orange)">RASSEMBLER</span></div>
+    <div><div class="ph" style="background-image:url(p4.jpg);background-position:50% 35%"></div><span style="--c:var(--green)">SE FORMER</span></div>
+    <div><div class="ph" style="background-image:url(p5.jpg);background-position:50% 50%"></div><span style="--c:#1d4fb8">DIALOGUER</span></div>
+    <div><div class="ph" style="background-image:url(p3.jpg);background-position:52% 30%"></div><span style="--c:var(--orange)">AGIR</span></div>
+  </div>
+  <div class="tag">Se former aujourd'hui <b>pour servir demain.</b></div>
+  <div class="wk"><div class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#f07a1f" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="4.5" fill="#f07a1f"/><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg></div><div>Excellente semaine à tous&nbsp;!</div></div>
+</div>
+<div class="flag"><i style="background:var(--orange)"></i><i style="background:#fff"></i><i style="background:var(--green)"></i></div>
+<div class="foot"><strong>Mamadou SANOGO</strong><span class="d"></span>Conseiller municipal<span class="d"></span>Président des jeunes d'Attécoubé</div>
+</div></body></html>
