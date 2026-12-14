@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css">
+<style>
+:root{--navy:#0b3a73;--navy2:#08294f;--orange:#f07a1f;--green:#16a04a;--sky:#5fb8ff;
+--W:1080px;--H:1527px;--gridH:690px;--fs:25px;--fh:80px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:var(--W);height:var(--H);overflow:hidden;font-family:Poppins,sans-serif}
+.c{position:relative;width:var(--W);height:var(--H);overflow:hidden;background:radial-gradient(120% 70% at 100% 0%,#14529c 0%,#0b3a73 45%,#08294f 100%);padding:56px 56px 0;color:#fff}
+.head{display:flex;justify-content:space-between;align-items:center}
+.lg{background:#fff;border-radius:20px;padding:12px 20px;box-shadow:0 10px 26px rgba(0,0,0,.25)}.lg img{height:84px;display:block}
+.num{text-align:right;line-height:1}
+.num small{display:block;font-size:17px;font-weight:700;letter-spacing:.24em;color:var(--sky)}
+.num b{display:block;font-weight:900;font-size:76px;color:var(--orange);letter-spacing:-2px}
+.num b sup{font-size:26px;letter-spacing:0;margin-right:4px;vertical-align:top;position:relative;top:12px;color:#fff}
+.title{margin-top:22px}
+.k{font-family:Lora,serif;font-style:italic;font-weight:500;color:var(--orange);font-size:44px;line-height:1}
+h1{font-weight:900;font-size:84px;line-height:.98;letter-spacing:-1px;margin-top:8px}
+h1 em{font-style:normal;color:var(--sky)}
+.grid{margin-top:26px;height:var(--gridH);display:grid;gap:12px;grid-template-columns:1.55fr 1fr 1fr;grid-template-rows:1fr 1fr}
+.grid div{border-radius:18px;background-size:cover;background-position:center;position:relative;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.grid .big{grid-row:span 2;border:5px solid #fff}
+.grid .big span{position:absolute;left:14px;bottom:14px;background:var(--orange);color:#fff;font-weight:800;font-size:16px;letter-spacing:.14em;padding:7px 14px;border-radius:20px}
+.grid .x{display:none}
+.txt{margin-top:26px;display:flex;gap:26px;align-items:stretch}
+.txt .bar{flex:none;width:8px;border-radius:4px;background:linear-gradient(180deg,var(--orange) 0 33%,#fff 33% 66%,var(--green) 66%)}
+.txt p{font-size:var(--fs);line-height:1.5;color:#e6eefa;text-wrap:pretty}
+.txt p b{color:var(--sky);font-weight:700}
+.txt p+p{margin-top:10px}
+.sig{font-family:Lora,serif;font-style:italic;font-weight:600;color:var(--orange);font-size:calc(var(--fs) + 9px)!important;margin-top:12px!important}
+.flag{position:absolute;left:0;right:0;bottom:var(--fh);height:8px;display:flex}.flag i{flex:1}
+.foot{position:absolute;left:0;right:0;bottom:0;height:var(--fh);background:#fff;display:flex;align-items:center;justify-content:center;gap:16px;color:var(--navy);font-size:21px;font-weight:600;flex-wrap:wrap;padding:0 40px}
+.foot .d{width:7px;height:7px;border-radius:50%;background:var(--orange)}
+.foot strong{font-weight:800}
+</style></head><body><div class="c">
+<div class="head"><div class="lg"><img src="logo-ms.jpg"></div><div class="num"><small>BONNE SEMAINE</small><b><sup>N°</sup>51</b></div></div>
+<div class="title"><div class="k">Réunions, formations, terrain :</div><h1>TOUJOURS<br><em>MOBILISÉS</em></h1></div>
+<div class="grid">
+  <div class="big" style="background-image:url(p1.jpg);background-position:58% 40%"><span>SUR LE TERRAIN</span></div>
+  <div style="background-image:url(p2.jpg);background-position:50% 25%"></div>
+  <div style="background-image:url(p3.jpg);background-position:52% 30%"></div>
+  <div style="background-image:url(p4.jpg);background-position:50% 35%"></div>
+  <div style="background-image:url(p5.jpg);background-position:50% 50%"></div>
+  <div class="x" style="background-image:url(p6.jpg);background-position:50% 50%"></div>
+  <div class="x" style="background-image:url(p7.jpg);background-position:50% 50%"></div>
+</div>
+<div class="txt"><div class="bar"></div><div>
+  <p>Des salles de réunion aux rues de nos quartiers, des séances sur le leadership aux actions pour l'environnement : notre jeunesse <b>se forme, se rassemble et agit</b>.</p>
+  <p>Chaque rencontre prépare les leaders de demain. Continuons à <b>proposer</b>, à <b>organiser</b> et à <b>impacter</b>.</p>
+  <p class="sig">Se former aujourd'hui pour servir demain.</p>
+</div></div>
+<div class="flag"><i style="background:var(--orange)"></i><i style="background:#fff"></i><i style="background:var(--green)"></i></div>
+<div class="foot"><strong>Mamadou SANOGO</strong><span class="d"></span>Conseiller municipal<span class="d"></span>Président des jeunes d'Attécoubé</div>
+</div></body></html>
