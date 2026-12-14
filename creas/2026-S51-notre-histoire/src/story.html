@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css">
 <style>
 :root{--navy:#0b3a73;--navy2:#08294f;--orange:#f07a1f;--green:#16a04a;--sky:#5fb8ff;
---W:1080px;--H:1920px;--gridH:900px;--fs:29px;--fh:120px}
+--W:1080px;--H:1920px;--gridH:820px;--fs:29px;--fh:120px}
 *{box-sizing:border-box;margin:0;padding:0}
 body{width:var(--W);height:var(--H);overflow:hidden;font-family:Poppins,sans-serif}
 .c{position:relative;width:var(--W);height:var(--H);overflow:hidden;background:radial-gradient(120% 70% at 100% 0%,#14529c 0%,#0b3a73 45%,#08294f 100%);padding:80px 50px 0;color:#fff}
@@ -13,7 +13,7 @@ body{width:var(--W);height:var(--H);overflow:hidden;font-family:Poppins,sans-ser
 .num b sup{font-size:26px;letter-spacing:0;margin-right:4px;vertical-align:top;position:relative;top:12px;color:#fff}
 .title{margin-top:40px}
 .k{font-family:Lora,serif;font-style:italic;font-weight:500;color:var(--orange);font-size:44px;line-height:1}
-h1{font-weight:900;font-size:96px;line-height:.98;letter-spacing:-1px;margin-top:8px}
+h1{margin-top:0!important;font-weight:900;font-size:96px;line-height:.98;letter-spacing:-1px;margin-top:8px}
 h1 em{font-style:normal;color:var(--sky)}
 .grid{margin-top:36px;height:var(--gridH);display:grid;gap:12px;grid-template-columns:1.55fr 1fr 1fr;grid-template-rows:1fr 1fr 1fr}
 .grid div{border-radius:18px;background-size:cover;background-position:center;position:relative;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.3)}
@@ -30,23 +30,27 @@ h1 em{font-style:normal;color:var(--sky)}
 .foot{position:absolute;left:0;right:0;bottom:0;height:var(--fh);background:#fff;display:flex;align-items:center;justify-content:center;gap:16px;color:var(--navy);font-size:21px;font-weight:600;flex-wrap:wrap;padding:0 40px}
 .foot .d{width:7px;height:7px;border-radius:50%;background:var(--orange)}
 .foot strong{font-weight:800}
+.wk{margin-top:22px;background:linear-gradient(90deg,#f07a1f,#f59a2c);border-radius:20px;padding:16px 26px;display:flex;align-items:center;gap:18px;box-shadow:0 12px 30px rgba(240,122,31,.35)}
+.wk .ic{flex:none;width:56px;height:56px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+.wk .t2{font-weight:900;font-size:calc(var(--fs) + 9px);color:#fff;letter-spacing:-.2px;line-height:1.1;text-transform:uppercase}
 </style></head><body><div class="c">
 <div class="head"><div class="lg"><img src="logo-ms.jpg"></div><div class="num"><small>BONNE SEMAINE</small><b><sup>N°</sup>51</b></div></div>
-<div class="title"><div class="k">Retour sur notre parcours,</div><h1>NOTRE HISTOIRE,<br><em>NOTRE FORCE</em></h1></div>
+<div class="title"><h1>NOTRE HISTOIRE,<br><em>NOTRE FORCE</em></h1></div>
 <div class="grid">
-  <div class="big" style="background-image:url(q1.jpg);background-position:58% 30%"><span>D’HIER À AUJOURD’HUI</span></div>
-  <div style="background-image:url(q2.jpg);background-position:30% 40%"></div>
-  <div style="background-image:url(q3.jpg);background-position:45% 40%"></div>
-  <div style="background-image:url(q4.jpg);background-position:55% 45%"></div>
-  <div style="background-image:url(q5.jpg);background-position:50% 40%"></div>
+  <div class="big" style="background-image:url(q1.jpg);background-position:52% 30%"><span>D’HIER À AUJOURD’HUI</span></div>
+  <div style="background-image:url(q2.jpg);background-position:52% 30%"></div>
+  <div style="background-image:url(q3.jpg);background-position:55% 40%"></div>
+  <div style="background-image:url(q4.jpg);background-position:50% 45%"></div>
+  <div style="background-image:url(q5.jpg);background-position:55% 40%"></div>
   <div class="x" style="grid-column:span 2;background-image:url(q6.jpg);background-position:50% 50%"></div>
-  <div class="x" style="background-image:url(q7.jpg);background-position:50% 50%"></div>
+  <div class="x" style="background-image:url(q7.jpg);background-position:45% 40%"></div>
 </div>
 <div class="txt"><div class="bar"></div><div>
-  <p>Des premières réunions aux micros des médias, des rues de nos quartiers aux grandes cérémonies : chaque image raconte <b>une jeunesse engagée</b>, unie et accompagnée par ses aînés.</p>
+  <p>Des rencontres de quartier aux grandes cérémonies, des réunions de travail aux actions solidaires : chaque image raconte <b>une jeunesse engagée</b>, unie et accompagnée par ses aînés.</p>
   <p>Ce chemin parcouru est notre fierté, et il nous oblige : continuons à <b>proposer</b>, à <b>organiser</b> et à <b>impacter</b>.</p>
   <p class="sig">Fiers d'hier, engagés pour demain.</p>
 </div></div>
+<div class="wk"><div class="ic"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#f07a1f" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="4.5" fill="#f07a1f"/><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg></div><div class="t2">Excellente semaine à tous&nbsp;!</div></div>
 <div class="flag"><i style="background:var(--orange)"></i><i style="background:#fff"></i><i style="background:var(--green)"></i></div>
 <div class="foot"><strong>Mamadou SANOGO</strong><span class="d"></span>Conseiller municipal<span class="d"></span>Président des jeunes d'Attécoubé</div>
 </div></body></html>
