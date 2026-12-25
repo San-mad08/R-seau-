@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css">
+<style>
+:root{--navy:#0b3a73;--navy2:#08294f;--orange:#f07a1f;--green:#16a04a;--red:#d7263d;--gold:#ffc94d;
+--W:1080px;--H:1920px;--pad:56px;--gap:34px;--fh:80px;--ff:22px;--lgh:96px;--st:170px;--tmt:20px;--t1:140px;--p1h:900px;--p1y:50%;--ov:46px;--p2w:470px;--pb:30px;--mq:38px;--mp:23px;--wkp:22px;--wkf:34px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:var(--W);height:var(--H);overflow:hidden;font-family:Poppins,sans-serif}
+.c{position:relative;width:var(--W);height:var(--H);overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#164e93 0%,#0b3a73 40%,#061f3d 100%);display:flex;flex-direction:column;padding:36px var(--pad) calc(var(--fh) + 8px);gap:var(--gap)}
+.snow{position:absolute;inset:0;pointer-events:none}
+.top{display:flex;justify-content:space-between;align-items:flex-start;position:relative;z-index:3}
+.lg{background:#fff;border-radius:20px;padding:12px 20px;box-shadow:0 10px 26px rgba(0,0,0,.3)}.lg img{height:var(--lgh);display:block}
+.stamp{width:var(--st);height:var(--st);border-radius:50%;background:var(--red);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;border:5px solid #fff;box-shadow:0 12px 30px rgba(0,0,0,.35);transform:rotate(8deg);line-height:1}
+.stamp small{font-size:calc(var(--st)*.1);font-weight:700;letter-spacing:.16em}
+.stamp b{font-size:calc(var(--st)*.44);font-weight:900;letter-spacing:-2px}
+.stamp b sup{font-size:calc(var(--st)*.15);vertical-align:top;position:relative;top:8px;margin-right:2px;letter-spacing:0}
+.title{position:relative;z-index:3;color:#fff;margin-top:var(--tmt)}
+.pill{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--navy);font-weight:800;letter-spacing:.16em;font-size:19px;padding:9px 20px;border-radius:30px;margin-bottom:12px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.pill i{font-style:normal;color:var(--red)}
+.t1{font-weight:900;font-size:var(--t1);line-height:.92;letter-spacing:-2px;text-shadow:0 6px 24px rgba(0,0,0,.45)}
+.t1 em{font-style:normal;color:var(--orange)}
+.sub{font-family:Lora,serif;font-style:italic;font-weight:600;font-size:calc(var(--t1)*.3);color:var(--gold);margin-top:6px}
+.ph1{position:relative;z-index:2;height:var(--p1h);flex:none;border-radius:26px;border:6px solid #fff;background:url(n1.jpg) 50% var(--p1y)/cover;box-shadow:0 20px 44px rgba(0,0,0,.45)}
+.ph1 .rib{position:absolute;left:-6px;top:28px;background:var(--red);color:#fff;font-weight:800;letter-spacing:.14em;font-size:17px;padding:8px 18px 8px 22px;border-radius:0 30px 30px 0;box-shadow:0 8px 18px rgba(0,0,0,.3)}
+.row{position:relative;z-index:3;display:flex;align-items:center;gap:30px;margin-top:calc(var(--ov) * -1)}
+.msg{flex:1;color:#fff;padding-top:var(--ov)}
+.msg q{display:block;font-family:Lora,serif;font-style:italic;font-weight:600;font-size:var(--mq);line-height:1.22;quotes:none}
+.msg q b{color:var(--orange);font-weight:700}
+.msg p{font-size:var(--mp);line-height:1.4;margin-top:12px;color:#d6e6ff}
+.ph2{flex:none;width:var(--p2w);aspect-ratio:2.2/1;border:8px solid #fff;border-bottom-width:var(--pb);border-radius:6px;background:url(n2.jpg) 50% 30%/cover;box-shadow:0 18px 36px rgba(0,0,0,.45);transform:rotate(4deg);position:relative}
+.ph2:after{content:"";position:absolute;left:50%;top:-22px;width:90px;height:30px;margin-left:-45px;background:rgba(255,255,255,.65);transform:rotate(-4deg)}
+.wk{position:relative;z-index:3;margin-top:auto;background:linear-gradient(90deg,#d7263d,#f07a1f);border-radius:20px;padding:var(--wkp) 26px;display:flex;align-items:center;justify-content:center;gap:16px;box-shadow:0 12px 30px rgba(215,38,61,.35)}
+.wk .ic{flex:none;width:50px;height:50px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:28px}
+.wk div:last-child{font-weight:900;font-size:var(--wkf);color:#fff;text-transform:uppercase;line-height:1.1;text-align:center}
+.flag{position:absolute;left:0;right:0;bottom:var(--fh);height:8px;display:flex;z-index:3}.flag i{flex:1}
+.foot{position:absolute;left:0;right:0;bottom:0;height:var(--fh);background:#fff;display:flex;align-items:center;justify-content:center;gap:16px;color:var(--navy);font-size:var(--ff);font-weight:600;padding:0 30px;z-index:3}
+.foot .d{width:7px;height:7px;border-radius:50%;background:var(--orange)}.foot strong{font-weight:800}
+</style></head><body><div class="c">
+<svg class="snow" id="snow"></svg>
+<div class="top"><div class="lg"><img src="logo-ms.jpg"></div><div class="stamp"><small>SEMAINE</small><b><sup>N°</sup>52</b></div></div>
+<div class="title"><div class="pill"><i>✦</i> NOËL SOLIDAIRE <i>✦</i></div><div class="t1">JOYEUX <em>NOËL</em></div><div class="sub">à tous les enfants d’Attécoubé !</div></div>
+<div class="ph1"><div class="rib">🎁 NOËL DES ENFANTS</div></div>
+<div class="row">
+  <div class="msg"><q>Chers enfants d’Attécoubé, <b>vos sourires sont notre plus beau cadeau.</b></q><p>Rêvez grand, grandissez dans la paix : nous serons toujours à vos côtés.</p></div>
+  <div class="ph2"></div>
+</div>
+<div class="wk"><div class="ic">🎄</div><div>Joyeux Noël et bonnes fêtes à tous&nbsp;!</div></div>
+<div class="flag"><i style="background:var(--orange)"></i><i style="background:#fff"></i><i style="background:var(--green)"></i></div>
+<div class="foot"><strong>Mamadou SANOGO</strong><span class="d"></span>Conseiller municipal<span class="d"></span>Président des jeunes d'Attécoubé</div>
+</div>
+<script>
+const s=document.getElementById('snow'),W=innerWidth,H=innerHeight;let r=7,h='';
+function rnd(){r=(r*9301+49297)%233280;return r/233280}
+for(let i=0;i<70;i++){const x=rnd()*W,y=rnd()*H,z=1+rnd()*3.5,o=.25+rnd()*.5;h+=`<circle cx="${x}" cy="${y}" r="${z}" fill="#fff" opacity="${o}"/>`}
+for(let i=0;i<9;i++){const x=rnd()*W,y=rnd()*H*.95,z=14+rnd()*22,o=.12+rnd()*.15;let p='';for(let k=0;k<6;k++){const a=k*Math.PI/3;p+=`M${x} ${y}L${x+z*Math.cos(a)} ${y+z*Math.sin(a)}`}h+=`<path d="${p}" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="${o}"/>`}
+s.setAttribute('width',W);s.setAttribute('height',H);s.innerHTML=h;
+</script></body></html>
