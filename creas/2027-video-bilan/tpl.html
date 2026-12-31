@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css"><style>
+:root{--navy:#0b3a73;--orange:#f07a1f;--green:#16a04a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1080px;overflow:hidden;background:#061f3d;font-family:Poppins,sans-serif;color:#fff}
+section{position:absolute;inset:0;overflow:hidden;opacity:0}
+.full{position:absolute;inset:-20px;background-size:cover}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,31,61,.55) 0%,rgba(6,31,61,0) 25%,rgba(6,31,61,.15) 45%,rgba(6,31,61,.92) 72%,#061f3d 100%)}
+.tint{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,58,115,.72),rgba(6,31,61,.94))}
+.top{position:absolute;top:36px;left:50px;right:50px;display:flex;justify-content:space-between;align-items:center;z-index:3}
+.lg{background:#fff;border-radius:16px;padding:9px 16px;box-shadow:0 10px 26px rgba(0,0,0,.3)}.lg img{height:62px;display:block}
+.tr{display:flex;align-items:center;gap:16px}.uj{width:96px;border-radius:12px;border:3px solid #fff;box-shadow:0 8px 20px rgba(0,0,0,.35);display:block}.tt{text-align:right;font-size:17px;letter-spacing:.18em;font-weight:600;line-height:1.35;text-shadow:0 2px 10px rgba(0,0,0,.5)}.tt b{font-weight:900;color:var(--orange)}
+.card{position:absolute;left:50px;right:50px;top:150px;height:560px;border-radius:26px;border:6px solid #fff;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.ph{position:absolute;inset:0;background-size:cover}
+.txt{position:absolute;left:56px;right:56px;top:745px;display:grid;grid-template-columns:auto 1fr;column-gap:26px;align-items:start}
+.num{grid-row:span 2;font-weight:900;font-size:104px;line-height:1;color:var(--orange)}.num small{display:block;font-size:30px;text-align:center;color:#fff;opacity:.7;margin-left:8px}
+.ti{font-weight:900;font-size:44px;line-height:1.08;margin-top:8px;letter-spacing:-.5px}
+.de{font-family:Lora,serif;font-style:italic;font-weight:600;font-size:30px;line-height:1.3;margin-top:16px;color:#d6e6ff}
+.li{font-size:34px;line-height:1.35;font-weight:500}.li b{color:var(--orange);font-weight:800}
+.prog{position:absolute;left:56px;right:56px;bottom:46px;display:flex;gap:10px}.prog i{flex:1;height:10px;border-radius:5px;background:rgba(255,255,255,.22)}.prog i.on{background:var(--orange)}
+.intro{position:absolute;left:56px;right:56px;bottom:70px}
+.pill{display:inline-block;background:var(--green);font-weight:800;letter-spacing:.18em;font-size:20px;padding:8px 20px;border-radius:30px;margin-bottom:20px}
+.big{font-weight:900;font-size:110px;line-height:.95;color:var(--orange);letter-spacing:-3px;text-shadow:0 8px 30px rgba(0,0,0,.45)}
+.h2{font-weight:800;font-size:46px;line-height:1.08;margin-top:14px}
+.lead{font-family:Lora,serif;font-style:italic;font-weight:600;font-size:32px;line-height:1.3;margin-top:18px}.lead b{color:var(--orange)}
+.sig{margin-top:30px;font-size:22px;line-height:1.45;border-top:3px solid rgba(255,255,255,.3);padding-top:22px}.sig b{font-size:28px;font-weight:800}
+.flag{position:absolute;left:0;right:0;bottom:0;height:10px;display:flex;z-index:9}.flag i{flex:1}
+.vals{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}.vals span{background:#f07a1f;border-radius:30px;padding:8px 18px;font-weight:800;font-size:22px;letter-spacing:.08em}.vals span:nth-child(even){background:#16a04a}</style></head><body>BODY
+<div class="flag"><i style="background:#f07a1f"></i><i style="background:#fff"></i><i style="background:#16a04a"></i></div>
+<script>
+const S=[...document.querySelectorAll('section')].map(e=>({e,s:+e.dataset.s,d:+e.dataset.e,a:[...e.querySelectorAll('.a')],k:[...e.querySelectorAll('.kb')]}));
+const X=.5,cl=v=>Math.max(0,Math.min(1,v)),ease=p=>1-Math.pow(1-p,3);window.TOTAL=__T__;
+window.seek=t=>{S.forEach((o,i)=>{if(t<o.s-.01||t>o.d+.01){o.e.style.display='none';return}o.e.style.display='block';
+let op=i==0?1:cl((t-o.s)/X);if(i<S.length-1)op*=1;else op*=cl((window.TOTAL-t)/0.8);o.e.style.opacity=op;o.e.style.zIndex=i;
+const lt=t-o.s,D=o.d-o.s;o.k.forEach((k,j)=>{const z=(i%2?1.10-0.08*lt/D:1.02+0.08*lt/D);k.style.transform=`scale(${z})`});
+o.a.forEach(a=>{const p=ease(cl((lt-(+a.dataset.d||0))/.6));a.style.opacity=p;
+a.style.transform=a.classList.contains('pop')?`scale(${0.6+0.4*p})`:`translateY(${(1-p)*50}px)`;a.style.transformOrigin='left center'})})};
+</script></body></html>
